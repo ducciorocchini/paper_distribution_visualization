@@ -89,14 +89,14 @@ simulate_three_species <- function(env_stack_base,
 
 species_suitability <- simulate_three_species(
   env_stack_base,
-  years   = 2000:2005,                 # or 2000:2020
+  years   = 2000:2005,                 
   curves  = curve_list,
   dt_tmin = 0.30, dt_tmax = 0.30,      # ~ +1.5 °C in 5 years
   dt_prec = 1.0,                       # ~ +5 in 5 years
   rescale = TRUE                       # important, avoids collapse to ~0
 )
 
-plot(species_suitability$inc)   # SpatRaster: layers y2000..y2020 (increasing species)
+plot(species_suitability$inc)   # SpatRaster: layers y2000..y2005 (increasing species)
 plot(species_suitability$inc, col=rocket(100))
 
 #-----
