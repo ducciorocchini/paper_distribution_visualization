@@ -104,9 +104,12 @@ plot(species_suitability$inc, col=rocket(100))
 
 # boxplot
 
-im.boxplot.layers(species_suitability$inc,
-   density = TRUE,
-   median_labels = TRUE,
-   limits = c(0.01, 0.99),
-   custom_colors = viridis::viridis(4, end = 0.5)
- )
+im.boxplot.layers(
+    species_suitability$inc,
+    density = TRUE,
+    median_labels = TRUE,
+    limits = c(0.01, 0.99),
+    custom_colors = viridis::viridis(6, end = 0.5),
+    flip = FALSE,
+    friedman_test = FALSE
+)
