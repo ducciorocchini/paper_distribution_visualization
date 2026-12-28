@@ -1,3 +1,4 @@
+# Code for the paper:
 # A distribution-based visualization framework for geographical raster data in R
 
 This repository contains the R scripts accompanying the manuscript *A distribution-based visualization framework for geographical raster data in R*, submitted to *Progress in Physical Geography*.
