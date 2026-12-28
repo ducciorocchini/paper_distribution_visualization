@@ -2,8 +2,6 @@
 library(terra)
 library(imageRy)
 
-# List files
-
 # Import image
 blet <- im.import("bach")
 blet <- flip(blet)
@@ -12,4 +10,10 @@ blet <- flip(blet)
 plot(blet)
 
 # Levelplot
-im.levelplot(blet, layer = 3, custom_colors = "mako", margin = "median")
+im.levelplot(
+    blet,
+    layer = 1,
+    margin = "median",
+    custom_colors = "mako",
+    contour = FALSE
+)
